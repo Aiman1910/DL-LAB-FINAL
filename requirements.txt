@@ -1,0 +1,11 @@
+tensorflow>=2.16
+keras>=3.0
+keras-tuner
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+kagglehub
+gradio
+jupyter
